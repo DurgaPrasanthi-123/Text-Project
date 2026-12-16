@@ -1,0 +1,110 @@
+Microsoft Windows [Version 10.0.26300.10253]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\hi\OneDrive\Desktop\MY PROJECT>git status
+fatal: not a git repository (or any of the parent directories): .git
+
+C:\Users\hi\OneDrive\Desktop\MY PROJECT>git init
+Initialized empty Git repository in C:/Users/hi/OneDrive/Desktop/MY PROJECT/.git/
+
+C:\Users\hi\OneDrive\Desktop\MY PROJECT>git status
+On branch master
+
+No commits yet
+
+nothing to commit (create/copy files and use "git add" to track)
+
+C:\Users\hi\OneDrive\Desktop\MY PROJECT>git config--global user.email "uddandidurgaprasanthi@gmail.com"
+git: 'config--global' is not a git command. See 'git --help'.
+
+C:\Users\hi\OneDrive\Desktop\MY PROJECT>git config --global user.email "uddandidurgaprasanthi@gmail.com"
+
+C:\Users\hi\OneDrive\Desktop\MY PROJECT>git config --global user.name "Prasanthi"
+
+C:\Users\hi\OneDrive\Desktop\MY PROJECT>git config --global --list
+user.email=uddandidurgaprasanthi@gmail.com
+user.name=Prasanthi
+
+C:\Users\hi\OneDrive\Desktop\MY PROJECT>git config --global init.defaultbranch "main"
+
+C:\Users\hi\OneDrive\Desktop\MY PROJECT>git config --global --list
+user.email=uddandidurgaprasanthi@gmail.com
+user.name=Prasanthi
+init.defaultbranch=main
+
+C:\Users\hi\OneDrive\Desktop\MY PROJECT>git status
+On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        demo.odt
+        demo1.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+C:\Users\hi\OneDrive\Desktop\MY PROJECT>git add demo.odt
+
+C:\Users\hi\OneDrive\Desktop\MY PROJECT>git add .
+
+C:\Users\hi\OneDrive\Desktop\MY PROJECT>git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   demo.odt
+        new file:   demo1.txt
+
+
+C:\Users\hi\OneDrive\Desktop\MY PROJECT>git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   demo.odt
+        new file:   demo1.txt
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   demo.odt
+
+
+C:\Users\hi\OneDrive\Desktop\MY PROJECT>git commit -m "New Files Included"
+[master (root-commit) 7a9f7c7] New Files Included
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 demo.odt
+ create mode 100644 demo1.txt
+
+C:\Users\hi\OneDrive\Desktop\MY PROJECT>git status
+On branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   demo.odt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+C:\Users\hi\OneDrive\Desktop\MY PROJECT>git add .
+
+C:\Users\hi\OneDrive\Desktop\MY PROJECT>git commit -m "Text Changes"
+[master 99670f6] Text Changes
+ 1 file changed, 2 insertions(+)
+
+C:\Users\hi\OneDrive\Desktop\MY PROJECT>git log(whom did the changes to the file and when did they )
+commit 99670f6623500a3175b0d6586461301eeb50edcc (HEAD -> master)
+Author: Prasanthi <uddandidurgaprasanthi@gmail.com>
+Date:   Tue Dec 15 16:11:15 2026 +0530
+
+    Text Changes
+
+commit 7a9f7c7fac16efb09efb302b39545cc4f8185a28
+Author: Prasanthi <uddandidurgaprasanthi@gmail.com>
+Date:   Tue Dec 15 16:09:17 2026 +0530
+
+    New Files Included
